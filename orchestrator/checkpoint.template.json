@@ -1,0 +1,12 @@
+{
+  "story_id": "REPLACE_WITH_STORY_KEY_OR_LOCAL_ID",
+  "current_phase": 1,
+  "last_completed_phase": 0,
+  "status": "not_started",
+  "approved_phases": [],
+  "rejected_phases": [],
+  "artifacts": [],
+  "open_questions": [],
+  "retry_counts": {},
+  "updated_at": null
+}
